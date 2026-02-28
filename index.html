@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stickman Motion &amp; Face Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@mediapipe/holistic/holistic.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- Toolbar -->
+    <div class="toolbar">
+      <button id="btn-startstop" class="btn btn-primary">
+        <span class="btn-icon">⏹</span>
+        <span class="btn-label">Stop</span>
+      </button>
+      <button id="btn-settings" class="btn btn-secondary">
+        <span class="btn-icon">⚙️</span>
+        <span class="btn-label">Pengaturan</span>
+      </button>
+    </div>
+
+    <!-- Canvas area -->
+    <div class="container">
+      <video class="input_video" autoplay playsinline></video>
+      <canvas class="output_canvas" width="800" height="600"></canvas>
+    </div>
+
+    <!-- Modal Pengaturan -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+      <div class="modal">
+        <div class="modal-header">
+          <h2>⚙️ Pengaturan</h2>
+          <button id="modal-close" class="modal-close">✕</button>
+        </div>
+        <div class="modal-body">
+          <label class="setting-row">
+            <span class="setting-label">Warna Background</span>
+            <div class="color-input-wrap">
+              <input type="color" id="input-bg-color" value="#00ff37" />
+              <span id="color-hex-display">#00ff37</span>
+            </div>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
