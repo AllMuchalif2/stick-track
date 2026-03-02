@@ -74,8 +74,8 @@ body {
 /* ===== CANVAS CONTAINER ===== */
 .container {
   position: relative;
-  width: 800px;
-  height: 600px;
+  width: 640px;
+  height: 480px;
   background-color: #000;
   border-radius: 10px;
   overflow: hidden;

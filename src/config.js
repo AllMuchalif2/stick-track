@@ -4,16 +4,16 @@
  */
 
 export const CAMERA_CONFIG = {
-  width: 800,
-  height: 600,
+  width: 640,
+  height: 480,
 };
 
 export const MODEL_CONFIG = {
-  modelComplexity: 1,
+  modelComplexity: 0,
   smoothLandmarks: true,
   enableSegmentation: false,
   smoothSegmentation: true,
-  refineFaceLandmarks: true,
+  refineFaceLandmarks: false,
   minDetectionConfidence: 0.5,
   minTrackingConfidence: 0.5,
 };

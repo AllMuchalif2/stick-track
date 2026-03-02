@@ -46,8 +46,8 @@ export function drawFace(ctx, canvas, face, color, neck = null) {
   ctx.strokeStyle = color;
 
   // --- Mata dinamis ---
-  _drawEye(ctx, canvas, face, 468, 159, 145, r); // mata kiri
-  _drawEye(ctx, canvas, face, 473, 386, 374, r); // mata kanan
+  _drawEye(ctx, canvas, face, 159, 159, 145, r); // mata kiri (pake 159 - top center)
+  _drawEye(ctx, canvas, face, 386, 386, 374, r); // mata kanan (pake 386 - top center)
 
   // --- Mulut dinamis ---
   _drawMouth(ctx, canvas, face, r);
